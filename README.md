@@ -2,7 +2,7 @@
 **AI & Embedded Systems Developer**
 
 📧 emirhangulunay@outlook.com  
-🌐 https://emirhangulunay.software  
+🌐 https://emirhangulunay.com 
 🔗 [LinkedIn](https://linkedin.com/in/emirhangulunay)  
 🔗 [GitHub](https://github.com/emirhangulunay)  
 
