@@ -3,6 +3,7 @@
 
 📧 emirhangulunay@outlook.com  
 🌐 https://emirhangulunay.com 
+
 🔗 [LinkedIn](https://linkedin.com/in/emirhangulunay)  
 🔗 [GitHub](https://github.com/emirhangulunay)  
 
